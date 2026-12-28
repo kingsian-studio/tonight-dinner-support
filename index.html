@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>今晚煮乜餸 · What's for Dinner — Privacy Policy & Support</title>
+  <style>
+    :root {
+      --bg: #FAF6F0;
+      --card: #FFFFFF;
+      --accent: #F07A1A;
+      --accent-soft: #FFF1E3;
+      --text: #221E1B;
+      --muted: #6C655E;
+      --border: #EDE6DC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "PingFang TC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      letter-spacing: -0.01em;
+    }
+    .brand p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: #ECE6DC;
+      padding: 4px;
+      border-radius: 999px;
+    }
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .lang-switch button.active {
+      background: var(--card);
+      color: var(--text);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+    nav {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 20px rgba(34, 30, 27, 0.03);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.3rem;
+      color: var(--text);
+    }
+    h3 {
+      margin: 22px 0 6px;
+      font-size: 1.02rem;
+      color: var(--text);
+    }
+    p, li {
+      color: #3D3732;
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .contact-box {
+      background: var(--bg);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 14px;
+      border: 1px solid var(--border);
+    }
+    .contact-box a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+    [data-lang] { display: none; }
+    body.show-zh [data-lang="zh"] { display: block; }
+    body.show-en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body class="show-zh">
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div data-lang="zh">
+          <h1>今晚煮乜餸</h1>
+          <p>唔使煩，一撳即出今晚菜單 · iOS App</p>
+        </div>
+        <div data-lang="en">
+          <h1>What's for Dinner</h1>
+          <p>Effortless daily meal planning · iOS App</p>
+        </div>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-zh" class="active" onclick="setLang('zh')">繁體中文</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- Traditional Chinese -->
+    <main data-lang="zh">
+      <nav>
+        <a href="#privacy-zh">隱私權政策</a>
+        <a href="#support-zh">技術支援與常見問題</a>
+      </nav>
+
+      <section id="privacy-zh" class="card">
+        <span class="badge">100% 離線本機儲存 · 不收集個人資料</span>
+        <h2>隱私權政策（Privacy Policy）</h2>
+        <p><strong>最後更新日期：</strong>2026 年 12 月 28 日</p>
+        <p>感謝您使用《今晚煮乜餸》（What's for Dinner）。我們高度重視您的個人隱私，本應用程式採用「完全離線、本機優先」設計，無需註冊帳戶即可使用全部功能。</p>
+
+        <h3>1. 資料收集聲明</h3>
+        <p>我們<strong>不會</strong>收集、追蹤、儲存或向任何第三方出售您的個人資料。本應用程式不含第三方廣告 SDK，亦不含任何用戶行為分析追蹤器。</p>
+
+        <h3>2. 本機資料儲存</h3>
+        <p>您在應用程式內建立的雪櫃食材、私房菜食譜、照片、收藏紀錄、買菜清單、晚餐歷史及偏好設定，全數僅儲存於您的 iPhone 本機裝置內（透過 Apple SwiftData 與 UserDefaults）。當您刪除應用程式時，本機資料亦會隨之移除。</p>
+
+        <h3>3. 系統權限使用說明</h3>
+        <ul>
+          <li><strong>相機與相簿（選用）：</strong>僅於您主動為「私房菜」拍照、選取圖片，或將「今晚菜單／單道食譜／買菜清單」海報圖片儲存至相簿時使用。所有圖片僅保留於您的裝置中，不會上傳至任何伺服器。</li>
+          <li><strong>本機通知（選用）：</strong>僅用於依您的雪櫃存貨與買菜清單，於裝置本機排程煮飯提醒；提醒排程完全在裝置端計算，不經過外部推播伺服器。您可隨時於應用程式內或 iOS 系統設定關閉。</li>
+        </ul>
+
+        <h3>4. 裝置端離線翻譯</h3>
+        <p>當您使用跨語系私房菜或自訂食材翻譯功能時，翻譯作業完全交由 Apple iOS 18 原生離線翻譯框架於您的裝置本機執行，不會將您的食譜內容傳送至我們的伺服器。</p>
+
+        <h3>5. 意見反饋電郵</h3>
+        <p>若您透過應用程式內「意見反饋」功能寄送電郵給我們，該電郵將由您自行選擇的郵件程式發送。我們僅會使用您提供的電郵地址與內容來回覆查詢及改善產品，絕不作其他用途。</p>
+
+        <h3>6. 兒童隱私</h3>
+        <p>本應用程式不收集任何年齡層用戶（包括 13 歲以下兒童）的個人識別資訊。</p>
+
+        <h3>7. 政策更新</h3>
+        <p>如未來版本新增雲端同步或帳戶等進階功能，我們將於新功能上線前更新本隱私權政策並明確告知用戶。</p>
+      </section>
+
+      <section id="support-zh" class="card">
+        <h2>技術支援與聯絡我們</h2>
+        <p>如果您在使用《今晚煮乜餸》時遇到任何問題、發現食譜錯誤，或有任何新功能建議，歡迎隨時電郵聯絡我們：</p>
+        <div class="contact-box">
+          <strong>支援電郵：</strong><a href="mailto:kingsian2023@gmail.com">kingsian2023@gmail.com</a><br />
+          <span>一般會於 2–3 個工作天內回覆。</span>
+        </div>
+
+        <h3>常見問題</h3>
+        <ul>
+          <li><strong>如何將菜單或買菜清單以英文分享給外傭／家人？</strong><br />點擊「分享」進入海報預覽頁後，直接點擊頂部的「繁體中文｜English」切換鍵，即可即時匯出英文版海報圖片（並自動換算英文食材單位），不會影響應用程式原本的中文介面。</li>
+          <li><strong>如何調整或關閉煮飯提醒？</strong><br />點擊「今晚食咩」頁面右上角的鈴鐺圖示，即可隨時切換「智能提醒」、「每日固定」或「關閉」。</li>
+          <li><strong>換手機後資料會保留嗎？</strong><br />目前版本採純離線本機儲存，資料受您的 iPhone 系統備份（如 iCloud 裝置備份）保護；日後版本將進一步規劃家庭雲端同步選項。</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- English -->
+    <main data-lang="en">
+      <nav>
+        <a href="#privacy-en">Privacy Policy</a>
+        <a href="#support-en">Support & FAQ</a>
+      </nav>
+
+      <section id="privacy-en" class="card">
+        <span class="badge">100% Offline & On-Device · No Data Collected</span>
+        <h2>Privacy Policy</h2>
+        <p><strong>Last Updated:</strong> December 28, 2026</p>
+        <p>Thank you for using <strong>What's for Dinner</strong> (《今晚煮乜餸》). Your privacy is important to us. The app is designed to be completely offline-first and requires no account registration.</p>
+
+        <h3>1. No Data Collection</h3>
+        <p>We do <strong>not</strong> collect, track, store, or share any personal data. The app contains no third-party advertising SDKs and no analytics trackers.</p>
+
+        <h3>2. On-Device Storage</h3>
+        <p>All data you create—including fridge inventory, custom recipes, recipe photos, favorites, shopping lists, dinner history, and preferences—is stored solely on your iPhone using Apple's local SwiftData and UserDefaults storage. Removing the app removes this local data from your device.</p>
+
+        <h3>3. Device Permissions</h3>
+        <ul>
+          <li><strong>Camera & Photo Library (Optional):</strong> Used only when you choose to take or pick a photo for a custom recipe, or save generated menu, recipe, or shopping list posters to your photo library. Photos never leave your device.</li>
+          <li><strong>Local Notifications (Optional):</strong> Used solely to schedule on-device cooking reminders based on your local fridge items and shopping list. No external push servers are used, and you can disable reminders anytime inside the app or in iOS Settings.</li>
+        </ul>
+
+        <h3>4. On-Device Translation</h3>
+        <p>Optional translation for custom recipes and ingredients is performed locally on your device via Apple's native iOS 18 Translation framework. No recipe content is transmitted to our servers.</p>
+
+        <h3>5. Support & Feedback Emails</h3>
+        <p>If you choose to email us via the in-app "Send Feedback" option, your email is sent through your own mail app. We use your email address and message strictly to respond to your inquiry and improve the app.</p>
+
+        <h3>6. Children's Privacy</h3>
+        <p>Because we do not collect any personal information from any user, we do not knowingly collect information from children under 13.</p>
+
+        <h3>7. Policy Updates</h3>
+        <p>If future versions introduce optional cloud sync or account features, we will update this Privacy Policy clearly before those features take effect.</p>
+      </section>
+
+      <section id="support-en" class="card">
+        <h2>Support & Contact</h2>
+        <p>Have a question, recipe suggestion, or bug report for <strong>What's for Dinner</strong>? We'd love to hear from you:</p>
+        <div class="contact-box">
+          <strong>Support Email:</strong> <a href="mailto:kingsian2023@gmail.com">kingsian2023@gmail.com</a><br />
+          <span>We typically respond within 2–3 business days.</span>
+        </div>
+
+        <h3>FAQ</h3>
+        <ul>
+          <li><strong>Can I share a menu or shopping list in English while using the app in Chinese (or vice versa)?</strong><br />Yes. Open any share poster preview and toggle <em>繁體中文 / English</em> at the top to export a single-language poster with localized units without changing your app's language.</li>
+          <li><strong>How do I customize or turn off cooking reminders?</strong><br />Tap the bell icon at the top-right of the home screen to switch between Smart Reminder, Daily, or Off at any time.</li>
+          <li><strong>Does the app require an internet connection?</strong><br />No. All 150 built-in recipes, fridge tracking, shopping lists, and poster exports work 100% offline.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 What's for Dinner (今晚煮乜餸). All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.className = lang === 'en' ? 'show-en' : 'show-zh';
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hant';
+    }
+    (function initLang() {
+      var hash = window.location.hash || '';
+      if (hash.endsWith('-en')) { setLang('en'); return; }
+      if (hash.endsWith('-zh')) { setLang('zh'); return; }
+      var navLang = (navigator.language || '').toLowerCase();
+      setLang(navLang.startsWith('zh') ? 'zh' : 'en');
+    })();
+  </script>
+</body>
+</html>
